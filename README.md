@@ -1,6 +1,6 @@
 # Moscow Restaurant Market Analysis
 
-[Русская версия](README_RU.md) · [**Open notebook**](moscow_restaurant_market_analysis_EN.ipynb)
+[Русская версия](README_RU.md) · [**Full analysis in Russian**](moscow_restaurant_market_analysis_RU.ipynb) · [English notebook overview](moscow_restaurant_market_analysis_EN.ipynb)
 
 ## Business objective
 

@@ -1,6 +1,6 @@
 # Анализ рынка общепита Москвы
 
-[English version](README.md) · [**Открыть тетрадку**](moscow_restaurant_market_analysis_RU.ipynb)
+[English version](README.md) · [**Открыть полный анализ**](moscow_restaurant_market_analysis_RU.ipynb)
 
 ## Исходная задача
 
