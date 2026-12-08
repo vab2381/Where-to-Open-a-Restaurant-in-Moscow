@@ -42,4 +42,4 @@ The analysis helps shortlist districts and formats for fieldwork. A location dec
 
 ## Project materials
 
-- [Analysis notebook](moscow_restaurant_market_analysis_EN.ipynb)
+- [English notebook overview](moscow_restaurant_market_analysis_EN.ipynb)
